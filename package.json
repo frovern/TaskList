@@ -1,0 +1,17 @@
+{
+  "name": "tasklist-api",
+  "version": "1.0.0",
+  "description": "REST API: список задач (Node.js, Express, PostgreSQL, JWT)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1"
+  }
+}
