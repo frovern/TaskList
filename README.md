@@ -73,7 +73,3 @@ psql -d tasklist -c "UPDATE users SET role='admin' WHERE email='admin@test.com';
 | tasks | id, title, description, status (`todo` / `in_progress` / `done`, по умолчанию `todo`), due_date, category_id → categories.id, user_id → users.id, created_at |
 
 **Связи** (все «один ко многим»): пользователь — категории, пользователь — задачи, категория — задачи.
-
-## Проверка в Postman
-
-Коллекция запросов лежит в папке `postman/` (регистрация, вход, создание категорий и задач, получение задач с фильтрами, обновление, удаление). Чтобы запустить: импортируй файл коллекции в Postman, выполни запрос входа и подставь полученный токен в авторизацию.
